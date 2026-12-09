@@ -4,4 +4,8 @@
     <File Path="Directory.Build.props" />
     <File Path="NuGet.config" />
   </Folder>
+  <Folder Name="/Tests/">
+  </Folder>
+  <Project Path="CK.DB.User.UserFacebook.AuthScope/CK.DB.User.UserFacebook.AuthScope.csproj" />
+  <Project Path="CK.DB.User.UserFacebook/CK.DB.User.UserFacebook.csproj" />
 </Solution>
